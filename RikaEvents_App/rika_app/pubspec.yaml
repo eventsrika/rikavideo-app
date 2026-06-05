@@ -1,0 +1,31 @@
+name: rika_events_video
+description: Rika Events — Record, watermark and share event videos instantly.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  camera: ^0.10.5+9
+  path_provider: ^2.1.2
+  path: ^1.9.0
+  url_launcher: ^6.2.6
+  permission_handler: ^11.3.1
+  video_player: ^2.8.6
+  share_plus: ^9.0.0
+  image_picker: ^1.1.2
+  shared_preferences: ^2.2.3
+  ffmpeg_kit_flutter: ^6.0.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/logo.png
